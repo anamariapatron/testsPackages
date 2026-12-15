@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Package emails report, 15 Dec 2026</title>
+<meta name="claude:search" content="A one-run triage report of GitHub issue notifications and user emails about Stata and R econometrics packages. It lists which issues got a reply draft, how each was classified, and the change notes for each package fix. Laid out as a sky-blue header band with key figures, a summary table with the software concerned, alerts, and one section per issue.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e6eef7);--sky:light-dark(#4fb3e8,#1d5f87);--soft:light-dark(#eef7fd,#12263b);--line:light-dark(#d5e6f2,#24405c);--or:#ff7a1a;--mut:light-dark(#4a5d75,#a9bccf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05}h2{font-size:28px;margin-top:1.6em}h3{font-size:20px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--sky);color:#10223a;padding:40px 0 32px}
+:root[data-theme=dark] header{color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) header{color:#fff}}
+header p{max-width:70ch;margin:.4em 0 0;font-size:17px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:28px}
+.figs div{font-size:15px}.figs b{display:block;font:600 44px/1 Outfit,sans-serif}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .w{display:flex;gap:20px;overflow-x:auto;padding-block:12px}nav a{flex:none;color:var(--ink);font-weight:600;text-decoration:none;font-size:15px}
+@media(max-width:900px){nav{position:static}}
+.alerts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.al{background:var(--soft);padding:18px 20px;border-radius:6px}.al.hot{border-inline-start:6px solid var(--or)}
+.al h3{font-size:18px}.al p{margin:0}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--soft)}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:600;font-size:13px;background:var(--sky);color:#10223a}.tag.c{background:var(--or)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-size:.92em}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:20px}
+.it{border:1px solid var(--line);border-radius:6px;padding:20px}.it ul{margin:.4em 0;padding-inline-start:1.2em}.it p{margin:.4em 0}
+.lab{font-weight:600}
+.mut{color:var(--mut);font-size:14px}
+footer{margin:48px 0 0;padding:24px 0;background:var(--soft);font-size:14px;color:var(--mut)}
+a{color:inherit}html{scroll-padding-top:72px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header><div class="w">
+<h1>12 issues need a package change; all 12 have reply drafts</h1>
+<p>Inbox check of 15 December 2026 (GitHub notifications and user emails since 1 September). Every draft is in Gmail, unsent, inside its issue thread. Sending one posts a comment on GitHub.</p>
+<div class="figs"><div><b>12</b>drafts written</div><div><b>12</b>class B (fix needed)</div><div><b>1</b>email left for you</div><div><b>0</b>"Human answer please"</div></div>
+</div></header>
+<nav><div class="w"><a href="#alerts">Alerts</a><a href="#summary">Summary</a><a href="#human">Human answer please</a><a href="#changes">Your changes</a><a href="#skipped">Skipped</a></div></nav>
+<main class="w">
+<h2 id="alerts">Look at these first</h2>
+<div class="alerts">
+<div class="al hot"><h3>CRAN cancelled DIDmultiplegtDYN 2.4.1</h3><p>Uwe Ligges cancelled the submission: "we do not want to receive any spam from the maintainer address!" Your Gmail auto-responder had replied to CRAN. It also answers Dropbox, Google, OpenAI and GitHub noreply addresses, and you. Turn it off or limit it before resubmitting.</p></div>
+<div class="al"><h3>Trashed issues are back in the inbox</h3><p>Earlier today these issue threads were in Trash. They are back in the inbox now, several labelled "Github issues 1226", so they were treated as open. If you meant to dismiss them, delete the drafts.</p></div>
+<div class="al"><h3>ChatDID request: your decision</h3><p>Margarita Lopez Forero (Banque de France) asks you to publish ChatDID's reference materials. This is a policy choice, so no AI reply was drafted.</p></div>
+</div>
+
+<h2 id="summary">Summary</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Source</th><th>Repo / package</th><th>Issue</th><th>Software</th><th>Request</th><th>Class</th><th>Why</th><th>Draft</th></tr></thead><tbody id="sum"></tbody></table></div>
+
+<h2 id="human">"Human answer please" threads</h2>
+<p>None this run.</p>
+
+<h2 id="changes">Your change needs to include</h2>
+<p class="mut">One section per class B item. Line numbers refer to the current main branch.</p>
+<div class="items" id="items"></div>
+
+<h2 id="skipped">Skipped</h2>
+<ul>
+<li>CI run failures (did_book, did_multiplegt_dyn R-CMD-check, nextjs-blog, Credible-Answers.github.io).</li>
+<li>Pull requests #180 to #194 on did_multiplegt_dyn.</li>
+<li>yatchew_test PR #22: a Copilot bot comment only. The fix for #21 (commit cfb3633) is on that branch and is not merged into main.</li>
+<li>The CRAN cancellation thread (flagged above) and the internal TwoWayFEWeights Julia thread.</li>
+<li>Email threads where your reply is the last message: John Moran (multisite), Melchisedek (Package Stata DID), Nils Sulzmann, cuijing3.</li>
+</ul>
+</main>
+<footer><div class="w">Generated by AI from the Gmail inbox and public clones of the Credible-Answers repositories, 15 December 2026. No email was sent.</div></footer>
+<script>{
+const S=[
+["GitHub","did_multiplegt_dyn","#178","Stata","reset() bugs; \"old_group_XX not found\" with by()","B","old_group_XX only created when cluster() is empty (ado l.825-827)"],
+["GitHub","did_multiplegt_dyn","#179","Stata","Not-yet-switched control dropped because of its treatment after it switches","B","Drop rule looks at later periods (ado ~l.1093-1107)"],
+["GitHub","did_multiplegt_dyn","#181","R","coef$vcov covariances use only the first group","B","PR #182 not merged; main still has the old code"],
+["GitHub","did_multiplegt_dyn","#183","R","Missing Y biases cell means with several rows per cell","B","PR #184 not merged"],
+["GitHub","did_multiplegt_dyn","#185","R","predict_het drops cohort dummies; formula ends in \"+\"","B","PR #186 not merged"],
+["GitHub","did_multiplegt_dyn","#187","R","trends_lin differences across gaps; switcher counts overwritten","B","PR #188 not merged"],
+["GitHub","did_multiplegt_dyn","#189","R","by / by_path wrong if the data has a column named b","B","PR #190 not merged"],
+["GitHub","did_multiplegt_dyn","#191","R","Placebo N leaves out switchers-out","B","PR #192 not merged"],
+["GitHub","did_multiplegt_dyn","#193","R","Errors with by on character/factor, by_path edge cases, effects_equal","B","PR #194 not merged"],
+["GitHub","did_multiplegt_stat","#27","Stata (P.S. on R)","AS on the default path not divided by the share of switchers","B","Still at ado l.3881"],
+["GitHub","did_multiplegt_stat","#28","Stata, R (also seen in Python)","IV-WAS SE changes with the instrument's units","B","Division commented out at ado l.4641-4642"],
+["GitHub","twowayfeweights","#20","R","R differs from Stata with several obs per cell and missing weights","B","utils.R:137 still uses tag1 == 1"],
+["Email","ChatDID","","n/a","Margarita Lopez Forero asks you to publish ChatDID's reference materials","C","Your policy decision, so no AI reply","no"]];
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('sum').innerHTML=S.map(r=>`<tr><td>${e(r[0])}</td><td>${e(r[1])}</td><td>${e(r[2])}</td><td>${e(r[3])}</td><td>${e(r[4])}</td><td><span class="tag${r[5]=='C'?' c':''}">${r[5]}</span></td><td>${e(r[6])}</td><td>${r[7]||'yes'}</td></tr>`).join('');
+const I=[
+["did_multiplegt_dyn #178","Stata, reset() option","by() combined with reset() stops with \"old_group_XX not found\". It should run within each by-group, and the other reset() cases the reporter lists should work.","Stata/did_multiplegt_dyn.ado l.825-827: old_group_XX is only created when cluster() is empty.",["Create old_group_XX whether or not cluster() is set.","Go through each reset() case in the issue and confirm it runs.","Make sure by() + reset() gives the same result as running each by-group separately."],"by() + reset(2) without cluster() on a small panel; compare with running each by-group alone."],
+["did_multiplegt_dyn #179","Stata, which controls are kept","A group that has not switched yet at time t is dropped as a control because of its treatment after it switches. It should only be dropped from its switch onward.","Stata/did_multiplegt_dyn.ado ~l.1093-1107 (the dont_drop_larger_lower block), unbalanced panels, non-binary treatment.",["Base the not-yet-switched check on periods up to t only.","Handle gaps in unbalanced panels without looking ahead.","Keep Stata and R consistent."],"Unbalanced panel where a late switcher has a gap: it should stay a control before its switch, and the result should match R."],
+["did_multiplegt_dyn #181","R, coef$vcov","The covariances between effects use only the first group. They should use all groups.","R/R/did_multiplegt_main.R l.2911-2921, ifelse(is.null(...), NA, ...). Open PR #182 has a fix and a test.",["Compute the covariance terms over all groups, not only the first.","Review PR #182 and merge it, or redo the change."],"Compare coef$vcov with the covariance of bootstrapped effects on a small panel."],
+["did_multiplegt_dyn #183","R, cell means","With several rows per (group, time) cell, missing outcomes bias the cell means.","R aggregation of rows into cells. Open PR #184 has a fix and a test.",["Drop rows with a missing outcome before averaging within cells.","Keep the cell weights consistent with the rows kept.","Review PR #184."],"Duplicate rows in each cell, set some Y to NA, compare with a one-row-per-cell panel built by hand."],
+["did_multiplegt_dyn #185","R, predict_het","When one cohort switches in period 2, the cohort indicators are dropped and the formula ends in \"+\".","R predict_het formula building. Open PR #186 has a fix and a test.",["Build the formula without a trailing \"+\" when a term list is empty.","Keep the cohort indicators in that case.","Review PR #186."],"A panel where one cohort switches in period 2, with predict_het on: it should run and report the cohort terms."],
+["did_multiplegt_dyn #187","R, trends_lin","trends_lin takes differences across missing periods, and the unweighted switcher counts get overwritten.","R trends_lin code. Open PR #188 has a fix and a test.",["Do not difference across a gap in time.","Stop overwriting the unweighted Switchers counts.","Review PR #188."],"Panel with one missing period per group, with trends_lin: compare with Stata."],
+["did_multiplegt_dyn #189","R, by / by_path","If the data has a column named b, by and by_path give wrong results because of the subset() name lookup.","R by / by_path code that uses subset(). Open PR #190 has a fix and a test.",["Select rows by explicit column reference instead of subset() name lookup.","Review PR #190."],"Add a column named b to a working example: results must not change."],
+["did_multiplegt_dyn #191","R, placebo N","The placebo sample size leaves out switchers-out.","R placebo count: pl$coalesce should be max_horizontal. Open PR #192 has a fix and a test.",["Count switchers-in and switchers-out in the placebo N.","Use max_horizontal instead of coalesce.","Review PR #192."],"Panel with switchers-out: placebo N should match Stata."],
+["did_multiplegt_dyn #193","R, by / by_path / effects_equal","by on a character or factor variable, by_path = \"all\", by_path larger than the number of paths, and effects_equal with fewer than two effects all error.","R argument handling for by, by_path and effects_equal. Open PR #194 has a fix and a test.",["Accept character and factor by variables.","Handle by_path = \"all\" and cap by_path at the number of paths with a message.","Skip or warn on effects_equal with fewer than two effects.","Review PR #194."],"Run each of the four cases from the issue; each should run or give a clear message."],
+["did_multiplegt_stat #27","Stata, AS estimator","On the default path, the AS estimator is not divided by the share of switchers. The reporter also mentions how the R WAS handles NaN.","STATA/did_multiplegt_stat.ado l.3881: scalar delta1_... = r(mean) //scalar(ES_...).",["Divide by the share of switchers, as the commented-out scalar(ES_...) does.","Check the R WAS NaN handling mentioned in the P.S."],"Compare AS with a hand calculation on a small panel with a known share of switchers."],
+["did_multiplegt_stat #28","Stata and R, IV-WAS standard error","The SE changes with the instrument's units while the estimate does not: tau in cents gives an SE of 2.877, in dollars 286.9, and the bootstrap gives 0.215. R does the same (3.19 and 366.8).","STATA/did_multiplegt_stat.ado l.4641-4642: delta_Y and delta_D are not divided by E|ΔZ| (the division is commented out), while Phi_Y and Phi_D are (l.4661, 4678) before Phi3 divides by delta_D.",["Divide delta_Y and delta_D by E|ΔZ| consistently with Phi_Y and Phi_D.","Make sure the influence function is divided by E|ΔZ| exactly once.","Apply the same fix in R."],"Gasoline data, lngpinc instrumented by tau at order 1: rescale tau by 100. The SE must not change and should be close to the bootstrap."],
+["twowayfeweights #20","R, several obs per cell and weights","R differs from Stata when there are several observations per cell or missing weights. The help file calls weights a column name, but the function takes a vector.","R/R/utils.R:137 df[(tag1 == 1) | (tag3 == 0)]; twowayfeweights_transform() runs before twowayfeweights_filter().",["Drop rows with a missing Y, D or weight before averaging within cells, as Stata does.","For fdTR and fdS, keep one observation per cell before computing the weights, so they sum to 1.","Fix the filter so a group's first row is kept when a control is missing there.","Fix the help for weights, or accept a column name."],"The reporter's sim.csv example: feTR beta should be 0.2955; fdTR should give 90 positive and 51 negative weights, a negative sum of -0.3426 and a total of 1."]];
+document.getElementById('items').innerHTML=I.map(x=>`<section class="it" id="${e(x[0].replace(/[^a-z0-9]+/gi,'-').toLowerCase())}"><h3>${e(x[0])}</h3><p class="mut">${e(x[1])}</p><p><span class="lab">Wrong vs expected:</span> ${e(x[2])}</p><p><span class="lab">Code involved:</span> ${e(x[3])}</p><p class="lab">The fix must:</p><ul>${x[4].map(b=>`<li>${e(b)}</li>`).join('')}</ul><p><span class="lab">Quick test:</span> ${e(x[5])}</p></section>`).join('');
+}</script>
+</body></html>
