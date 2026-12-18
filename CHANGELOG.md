@@ -48,7 +48,7 @@ This log records the changes and issue reports shared on 18 December 2026. Test 
 - `run_jobs.py` runs one job per spec (Stata in parallel, R and Python one by one), and `--merge-only` re-merges existing jobs.
 
 
-## 2026-12-18
+## 2026-12-18: R reported differences with Stata
 
 ###  Covariance matrix off-diagonal entries
 
